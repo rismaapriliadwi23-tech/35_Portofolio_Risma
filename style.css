@@ -300,3 +300,90 @@ body {
   .footer-content { flex-direction: column; gap: 0.5rem; text-align: center; }
 }
 
+/* =====================================
+   PERBAIKAN TAMPILAN SERTIFIKAT
+   ===================================== */
+
+/* Menyamakan posisi kanan dan kiri dengan Portfolio */
+#certificates {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 6rem 5%;
+}
+
+/* Judul dan kategori */
+#certificates .section-header {
+    margin-bottom: 3rem;
+}
+
+#certificates .certificate-category {
+    margin: 3rem 0 1.5rem;
+}
+
+/* Grid sertifikat */
+#certificates .certificate-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+}
+
+/* Kartu sertifikat */
+#certificates .certificate-grid .portfolio-item {
+    width: 100%;
+    padding: 0;
+    overflow: hidden;
+}
+
+/* Gambar sertifikat agar tidak terpotong */
+#certificates .certificate-img {
+    width: 100%;
+    height: auto;
+    min-height: 200px;
+    aspect-ratio: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    background: rgba(255,255,255,0.05);
+}
+
+#certificates .certificate-img img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: none;
+    object-fit: contain;
+    transform: none;
+}
+
+/* Deskripsi sertifikat */
+#certificates .certificate-info {
+    padding: 1.3rem;
+}
+
+#certificates .certificate-info p {
+    color: var(--text-dim);
+    font-size: 0.9rem;
+    line-height: 1.7;
+}
+
+/* TABLET */
+@media (max-width: 968px) {
+    #certificates .certificate-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* HP */
+@media (max-width: 600px) {
+    #certificates {
+        padding: 4rem 5%;
+    }
+
+    #certificates .certificate-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
