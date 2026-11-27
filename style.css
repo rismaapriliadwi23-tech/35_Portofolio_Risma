@@ -299,3 +299,55 @@ body {
   .admin-main { padding: 1.5rem; }
   .footer-content { flex-direction: column; gap: 0.5rem; text-align: center; }
 }
+
+/* Mengatur seluruh elemen */
+* {
+    box-sizing: border-box;
+}
+
+/* Mengatur halaman */
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+/* Mengatur container */
+.container {
+    width: 100%;
+    max-width: 100%;
+    padding: 20px;
+    margin: 0 auto;
+}
+
+/* Mengatur judul dan teks */
+h1, h2, p {
+    width: 100%;
+    text-align: left;
+}
+
+/* Mengatur gambar */
+.container-gambar {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    width: 100%;
+}
+
+.container-gambar img {
+    width: 100%;
+    height: 250px;
+    object-fit: contain;
+}
+
+/* Tampilan HP */
+@media (max-width: 600px) {
+    .container-gambar {
+        grid-template-columns: 1fr;
+    }
+
+    .container {
+        padding: 10px;
+    }
+}
