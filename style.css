@@ -395,5 +395,22 @@ body {
   margin: 0 auto;
   border-radius: 15px;
 }
+/* FOTO PROFIL HOME */
+.home-profile {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 25px auto;
+  width: 100%;
+}
 
-
+.home-profile img {
+  width: 180px;
+  height: 220px;
+  object-fit: contain;
+  object-position: center;
+  display: block;
+  border-radius: 15px;
+  border: 2px solid #a855f7;
+  box-shadow: 0 0 20px rgba(168, 85, 247, 0.3);
+}
