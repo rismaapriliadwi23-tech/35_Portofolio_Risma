@@ -397,16 +397,21 @@ body {
 }
 
 /* Ukuran gambar sertifikat SoloLearn */
-.portfolio-item .portfolio-image {
+.sololearn-image {
   width: 100%;
-  aspect-ratio: 4 / 3;
+  height: 160px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   overflow: hidden;
-  border-radius: 12px;
+  padding: 10px;
+  box-sizing: border-box;
 }
 
-.portfolio-item .portfolio-image img {
+.sololearn-image img {
   width: 100%;
   height: 100%;
   object-fit: contain;
+  object-position: center;
   display: block;
 }
