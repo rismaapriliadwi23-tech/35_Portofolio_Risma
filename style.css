@@ -395,3 +395,18 @@ body {
   display: block;
   margin: auto;
 }
+
+/* Ukuran gambar sertifikat SoloLearn */
+.portfolio-item .portfolio-image {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.portfolio-item .portfolio-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
