@@ -537,3 +537,36 @@ function escapeHtml(str) {
     .replace(/"/g, '&quot;')
     .replace(/'/g, '&#039;');
 }
+
+// ==============================
+// DARK & LIGHT MODE
+// ==============================
+
+const themeToggle = document.getElementById("themeToggle");
+
+// Ambil tema yang tersimpan
+const savedTheme = localStorage.getItem("risma_theme");
+
+// Atur tema saat halaman dibuka
+if (savedTheme === "light") {
+    document.body.classList.add("light-mode");
+    themeToggle.textContent = "🌙";
+} else {
+    document.body.classList.remove("light-mode");
+    themeToggle.textContent = "☀️";
+}
+
+// Fungsi pergantian tema
+themeToggle.addEventListener("click", function () {
+
+    document.body.classList.toggle("light-mode");
+
+    if (document.body.classList.contains("light-mode")) {
+        themeToggle.textContent = "🌙";
+        localStorage.setItem("risma_theme", "light");
+    } else {
+        themeToggle.textContent = "☀️";
+        localStorage.setItem("risma_theme", "dark");
+    }
+
+});
