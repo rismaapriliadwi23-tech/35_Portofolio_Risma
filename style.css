@@ -466,3 +466,125 @@ body {
         line-height: 1.6;
     }
 }
+
+/* ==============================
+   DARK & LIGHT MODE
+============================== */
+
+/* Tombol pergantian tema */
+.theme-toggle {
+    width: 42px;
+    height: 42px;
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 50%;
+    background: rgba(255,255,255,0.1);
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s ease;
+    margin-left: 12px;
+}
+
+.theme-toggle:hover {
+    transform: rotate(20deg) scale(1.1);
+}
+
+/* TRANSISI PERGANTIAN TEMA */
+body,
+.navbar,
+.bento-card,
+.portfolio-item,
+.glass-card,
+.contact-info,
+.contact-form,
+input,
+textarea {
+    transition: background-color 0.3s ease,
+                color 0.3s ease,
+                border-color 0.3s ease;
+}
+
+/* ==============================
+   LIGHT MODE
+============================== */
+
+body.light-mode {
+    background: #f8f7fc;
+    color: #292438;
+}
+
+/* Navbar */
+.light-mode .navbar {
+    background: rgba(255,255,255,0.85);
+    border-color: rgba(0,0,0,0.08);
+}
+
+.light-mode .nav-link,
+.light-mode .nav-logo {
+    color: #292438;
+}
+
+.light-mode .theme-toggle {
+    background: #eee8fa;
+    border-color: #d8c9ed;
+    color: #292438;
+}
+
+/* Judul dan teks */
+.light-mode .section-title,
+.light-mode .section-header,
+.light-mode .about-text,
+.light-mode .about-text h3,
+.light-mode .stat-label,
+.light-mode .certificate-category h3 {
+    color: #292438;
+}
+
+.light-mode .hero-subtitle {
+    color: #625c70;
+}
+
+/* Kartu */
+.light-mode .bento-card,
+.light-mode .portfolio-item,
+.light-mode .glass-card,
+.light-mode .contact-info,
+.light-mode .contact-form {
+    background: #ffffff;
+    color: #292438;
+    border: 1px solid #e8e1f0;
+}
+
+/* Deskripsi */
+.light-mode .certificate-info p,
+.light-mode .portfolio-overlay p,
+.light-mode .contact-info p {
+    color: #625c70;
+}
+
+/* Form */
+.light-mode input,
+.light-mode textarea {
+    background: #f5f2fa;
+    color: #292438;
+    border: 1px solid #ded5e9;
+}
+
+.light-mode input::placeholder,
+.light-mode textarea::placeholder {
+    color: #92899e;
+}
+
+/* Footer */
+.light-mode .footer {
+    color: #625c70;
+    border-color: #e8e1f0;
+}
+
+/* Background aurora */
+.light-mode .aurora {
+    opacity: 0.35;
+}
