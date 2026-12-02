@@ -396,22 +396,26 @@ body {
   margin: auto;
 }
 
-/* Ukuran gambar sertifikat SoloLearn */
-.sololearn-image {
-  width: 100%;
-  height: 160px;
+/* Menyamakan ukuran teks sertifikat */
+.certificate-info {
+  padding: 15px 20px 20px;
+  min-height: 145px;
   display: flex;
-  align-items: center;
-  justify-content: center;
-  overflow: hidden;
-  padding: 10px;
-  box-sizing: border-box;
+  flex-direction: column;
 }
 
-.sololearn-image img {
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-  object-position: center;
-  display: block;
+.certificate-info span {
+  font-size: 11px;
+}
+
+.certificate-info h3 {
+  font-size: 18px;
+  line-height: 1.4;
+  min-height: 25px;
+}
+
+.certificate-info p {
+  font-size: 14px;
+  line-height: 1.6;
+  margin-top: 5px;
 }
