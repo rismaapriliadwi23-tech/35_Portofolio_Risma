@@ -1,4 +1,4 @@
-# Portofolio Risma Aprilia Dwi
+# Portofolio Risma Aprilia Dwi Riswanda
 
 Website portofolio pribadi untuk tugas Projek Kreatif dan Kewirausahaan - SMK Krian 1 Sidoarjo.
 Berisi profil, keahlian, galeri karya, sertifikat, dan kontak.
