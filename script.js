@@ -570,3 +570,16 @@ themeToggle.addEventListener("click", function () {
     }
 
 });
+
+// Tombol Ganti Bahasa
+const langBtn = document.getElementById('lang-toggle');
+let currentLang = 'id';
+
+langBtn.addEventListener('click', () => {
+  currentLang = currentLang === 'id' ? 'en' : 'id';
+  langBtn.textContent = currentLang === 'id' ? 'EN' : 'ID';
+
+  document.querySelectorAll('[data-en]').forEach(el => {
+    el.textContent = el.getAttribute(`data-${currentLang}`);
+  });
+});
